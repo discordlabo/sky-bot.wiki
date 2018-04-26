@@ -1,4 +1,4 @@
-# Indentation & Line Spacing
+## Indentation & Line Spacing
 * Indentation should be **2** spaces.
 * **1** line should separate each function/class.
 ```python
@@ -13,8 +13,7 @@ class io():
   def name(self):
     return "Placeholder Package"```
 
-
-# Commas & Comments (PEP 8)
+## Commas & Comments (PEP 8)
 * Commas should have **1** space (` `) after them. (Like English)
 * Comments
   * Inline Comments should start with `  # ` or be separated from the statement by **2** spaces, and should start with an `# `.
