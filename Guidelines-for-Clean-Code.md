@@ -1,7 +1,7 @@
 # Indentation & Line Spacing
 * Indentation should be **2** spaces.
 * **1** line should separate each function/class.
-* ```python
+```python
 class io():
 
   def __init__(self, version, bot):
